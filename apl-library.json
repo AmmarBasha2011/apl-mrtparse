@@ -1,0 +1,20 @@
+{
+  "name": "mrtparse",
+  "package": "mrtparse",
+  "version": "1.0.0",
+  "title": "مكتبة mrtparse للغة APL",
+  "description": "مكتبة mrtparse للغة APL. كلمات عربية للغة APL تلف حزمة mrtparse.",
+  "entry": "mrtparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mrtparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mrtparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mrtparse"
+}
